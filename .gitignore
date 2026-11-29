@@ -1,0 +1,27 @@
+# Gretl temporary and backup files
+*.bak
+*.tmp
+*.log
+*.gretl~
+*.gdt~
+*.inp~
+*.gretl
+*.gretlrc
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# Python / analysis cache (if added later)
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environment files
+.env
+.venv/
+venv/
